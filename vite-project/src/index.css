@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+button {
+    background: none;
+    border: none;
+}
